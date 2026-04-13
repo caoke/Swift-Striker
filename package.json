@@ -1,0 +1,19 @@
+{
+  "name": "swift-striker",
+  "version": "1.0.0",
+  "main": "book.mjs",
+  "type": "module",
+  "scripts": {
+    "chrome": "node start-chrome.mjs",
+    "book": "node book.mjs"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "Semi-auto sport venue booking tool for ydmap.cn",
+  "dependencies": {
+    "playwright": "^1.59.1",
+    "puppeteer-core": "^24.40.0",
+    "sharp": "^0.34.5"
+  }
+}

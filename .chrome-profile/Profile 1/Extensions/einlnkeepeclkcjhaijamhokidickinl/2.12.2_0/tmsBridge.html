@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Shopee FE Dev Tools</title>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, maximum-scale=1, minimum-scale=1, user-scalable=no"
+    />
+    <!--
+      This TMS Bridge is used to resolve the correct search condition for certain schema ID,
+      there is currently no specific page in TMS portal that can show a schema based on just the schema ID
+    -->
+    <style>
+      * {
+        box-sizing: border-box;
+      }
+      html,
+      body {
+        font-size: 20px;
+        font-family: sans-serif;
+        margin: 0;
+        padding: 0;
+      }
+      a {
+        color: #ee4d2d;
+        text-decoration: none;
+      }
+      .loading,
+      .error {
+        min-height: 120px;
+        width: 100%;
+        padding: 16px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+      }
+      .error {
+        min-height: 0;
+        color: red;
+        margin: 0;
+        word-break: break-all;
+        white-space: pre-wrap;
+      }
+      .tmsLink {
+        display: none;
+        padding: 16px;
+      }
+      .multiple {
+        padding: 16px;
+        display: none;
+      }
+      .multiple a * {
+        display: block;
+      }
+      .multiple li {
+        margin-bottom: 12px;
+      }
+      .show {
+        display: block;
+      }
+      .hide {
+        display: none;
+      }
+    </style>
+  </head>
+  <body>
+    <div id="loading" class="loading">Loading...</div>
+    <pre id="error" class="error"></pre>
+    <div id="tmsLink" class="tmsLink">
+      You can
+      <a
+        href="https://trafficsuite.shopee.io/tms/tracker/trackerLibrary"
+        target="_blank"
+        >click here</a
+      >
+      to go to TMS Portal to search for any relevant schemas
+    </div>
+    <div id="multiple" class="multiple">
+      There are multiple linked V3 events:
+      <ul id="links"></ul>
+    </div>
+    <script src="./tmsBridge.js"></script>
+  </body>
+</html>

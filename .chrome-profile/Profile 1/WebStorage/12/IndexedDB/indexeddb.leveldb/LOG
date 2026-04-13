@@ -1,0 +1,6 @@
+2026/04/09-10:25:41.950 284128f Creating DB /Users/kecao/Desktop/work/Swift-Striker/.chrome-profile/Profile 1/WebStorage/12/IndexedDB/indexeddb.leveldb since it was missing.
+2026/04/09-10:25:41.955 284128f Reusing MANIFEST /Users/kecao/Desktop/work/Swift-Striker/.chrome-profile/Profile 1/WebStorage/12/IndexedDB/indexeddb.leveldb/MANIFEST-000001
+2026/04/09-15:47:58.551 2841213 Level-0 table #5: started
+2026/04/09-15:47:58.554 2841213 Level-0 table #5: 17201 bytes OK
+2026/04/09-15:47:58.556 2841213 Delete type=0 #3
+2026/04/09-15:47:58.558 2841213 Manual compaction at level-0 from (begin) .. (end); will stop at (end)

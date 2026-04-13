@@ -1,0 +1,6 @@
+2026/04/13-10:00:57.665 2841215 Reusing MANIFEST /Users/kecao/Desktop/work/Swift-Striker/.chrome-profile/Profile 1/IndexedDB/https_mail.google.com_0.indexeddb.leveldb/MANIFEST-000001
+2026/04/13-10:00:57.666 2841215 Recovering log #3
+2026/04/13-10:00:57.668 2841215 Reusing old log /Users/kecao/Desktop/work/Swift-Striker/.chrome-profile/Profile 1/IndexedDB/https_mail.google.com_0.indexeddb.leveldb/000003.log 
+2026/04/13-10:01:25.262 2841227 Level-0 table #5: started
+2026/04/13-10:01:25.284 2841227 Level-0 table #5: 3171936 bytes OK
+2026/04/13-10:01:25.292 2841227 Delete type=0 #3

@@ -1,0 +1,1 @@
+import{c as _}from"./M5C3T6FS.js";var A=`${_}/ai-tools/`,t=`${_}/ai-tools/ai-chat/`,E=`${_}/ai-tools/ai-art/`,T=`${_}/ai-tools/ai-search/`,H=`${_}/ai-tools/ai-rewriter/`,I=`${_}/app/`,C=`${_}/app/`;export{C as a};

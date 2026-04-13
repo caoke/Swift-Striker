@@ -1,0 +1,1 @@
+{"version":3,"file":"devtools.js","mappings":"AACA","sources":["webpack://decker/./shell/_/devtools.js"],"sourcesContent":["// create panel\nchrome.devtools.panels.create('Shopee Web Dev Tools', 'decker_16.png', 'panel.html');"],"names":[],"sourceRoot":""}

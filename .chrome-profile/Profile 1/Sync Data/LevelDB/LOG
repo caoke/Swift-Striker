@@ -1,0 +1,15 @@
+2026/04/13-09:50:44.496 2841228 Reusing MANIFEST /Users/kecao/Desktop/work/Swift-Striker/.chrome-profile/Profile 1/Sync Data/LevelDB/MANIFEST-000001
+2026/04/13-09:50:44.497 2841228 Recovering log #12
+2026/04/13-09:50:44.498 2841228 Reusing old log /Users/kecao/Desktop/work/Swift-Striker/.chrome-profile/Profile 1/Sync Data/LevelDB/000012.log 
+2026/04/13-10:19:27.242 2841213 Level-0 table #16: started
+2026/04/13-10:19:27.246 2841213 Level-0 table #16: 122631 bytes OK
+2026/04/13-10:19:27.249 2841213 Delete type=0 #12
+2026/04/13-10:19:27.255 2841213 Compacting 4@0 + 1@1 files
+2026/04/13-10:19:27.261 2841213 Generated table #17@0: 177 keys, 52550 bytes
+2026/04/13-10:19:27.261 2841213 Compacted 4@0 + 1@1 files => 52550 bytes
+2026/04/13-10:19:27.262 2841213 compacted to: files[ 0 1 1 0 0 0 0 ]
+2026/04/13-10:19:27.263 2841213 Delete type=2 #16
+2026/04/13-10:19:27.263 2841213 Delete type=2 #7
+2026/04/13-10:19:27.263 2841213 Delete type=2 #13
+2026/04/13-10:19:27.263 2841213 Delete type=2 #11
+2026/04/13-10:19:27.263 2841213 Delete type=2 #9

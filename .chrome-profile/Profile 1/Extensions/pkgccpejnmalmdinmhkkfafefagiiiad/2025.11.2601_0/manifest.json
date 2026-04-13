@@ -1,0 +1,52 @@
+{
+   "action": {
+      "default_icon": "static/img/fe-16.png",
+      "default_popup": "popup/index.html",
+      "default_title": "FeHelper(前端助手)"
+   },
+   "background": {
+      "service_worker": "background/background.js",
+      "type": "module"
+   },
+   "commands": {
+      "_execute_action": {
+         "suggested_key": {
+            "default": "Alt+Shift+J"
+         }
+      }
+   },
+   "content_scripts": [ {
+      "all_frames": true,
+      "exclude_globs": [ "https://chrome.google.com/*" ],
+      "js": [ "static/vendor/jquery/jquery-3.3.1.min.js", "static/vendor/evalCore.min.js" ],
+      "matches": [ "http://*/*", "https://*/*", "file://*/*" ],
+      "run_at": "document_start"
+   } ],
+   "content_security_policy": {
+      "extension_pages": "script-src 'self'; style-src 'self' 'unsafe-inline'; object-src 'self'"
+   },
+   "description": "FE助手：JSON自动格式化、手动格式化，支持排序、解码、下载等，更多功能可在配置页按需安装！",
+   "homepage_url": "https://www.fehelper.com",
+   "host_permissions": [ "http://*/*", "https://*/*", "file://*/*" ],
+   "icons": {
+      "128": "static/img/fe-128.png",
+      "16": "static/img/fe-16.png",
+      "48": "static/img/fe-48.png"
+   },
+   "key": "MIGfMA0GCSqGSIb3DQEBAQUAA4GNADCBiQKBgQCkkIY0Mapkm3PZ08zRKVaRhC988S5xg9REf6g7rrexMVA4Ku+19fIlI0KrKLDl4SEubKotUgJiro4vMN+tnmlPd/4qPYgUUgms7pEJJTUpQrYziRA16v8vadwkaz07S3WmabxJ5hHn0TdTOpXq4TaNb4Tx3r2nvkYNcnbk2b3gvwIDAQAB",
+   "manifest_version": 3,
+   "name": "FeHelper(前端助手)",
+   "optional_permissions": [ "downloads" ],
+   "options_ui": {
+      "open_in_tab": true,
+      "page": "options/index.html"
+   },
+   "permissions": [ "tabs", "scripting", "contextMenus", "activeTab", "storage", "notifications", "unlimitedStorage" ],
+   "short_name": "FeHelper",
+   "update_url": "https://clients2.google.com/service/update2/crx",
+   "version": "2025.11.2601",
+   "web_accessible_resources": [ {
+      "matches": [ "\u003Call_urls>" ],
+      "resources": [ "static/img/fe-16.png", "static/img/fe-48.png", "static/img/loading.gif", "json-format/format-lib.js", "json-format/json-abc.js", "json-format/json-bigint.js", "json-format/json-decode.js", "json-format/json-worker.js", "static/vendor/jquery/jquery-3.3.1.min.js", "static/vendor/evalCore.min.js", "background/awesome.js", "background/tools.js", "code-beautify/beautify.js", "code-beautify/beautify-css.js" ]
+   } ]
+}

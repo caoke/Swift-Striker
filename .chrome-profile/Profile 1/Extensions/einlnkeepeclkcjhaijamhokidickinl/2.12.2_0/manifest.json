@@ -1,0 +1,54 @@
+{
+   "action": {
+      "default_icon": {
+         "16": "decker_16.png",
+         "32": "decker_32.png",
+         "64": "decker_64.png"
+      },
+      "default_popup": "popup.html",
+      "default_title": "Shopee FE Dev Tools"
+   },
+   "background": {
+      "service_worker": "background.js"
+   },
+   "browser_specific_settings": {
+      "gecko": {
+         "id": "einlnkeepeclkcjhaijamhokidickinl@chrome-store-foxified-1618892254",
+         "update_url": "https://files.webfe.shopee.io/decker/update-manifest.json"
+      }
+   },
+   "content_scripts": [ {
+      "js": [ "content.js" ],
+      "matches": [ "*://*.shopee.io/*", "*://*.shopee.sg/*", "*://*.shopee.co.id/*", "*://*.shopee.com.my/*", "*://*.shopee.co.th/*", "*://*.shopee.vn/*", "*://*.shopee.tw/*", "*://*.shopee.ph/*", "*://*.shopee.com.br/*", "*://*.shopee.com.mx/*", "*://*.shopee.com.co/*", "*://*.shopee.cl/*", "*://*.shopee.fr/*", "*://*.shopee.pl/*", "*://*.shopee.es/*", "*://*.shopee.in/*", "*://*.shopee.com.ar/*", "*://*.shopeekh.com/*", "*://*.shopee.com.mm/*", "*://*.shopee.com.la/*", "*://*.shopee.com/*", "*://*.tutid.co.id/*", "*://*.localhost/*", "*://0.0.0.0/*", "*://127.0.0.1/*" ],
+      "run_at": "document_start"
+   }, {
+      "all_frames": true,
+      "js": [ "pb_iframe_content.js" ],
+      "matches": [ "*://*.shopee.io/*", "*://*.shopee.sg/*", "*://*.shopee.co.id/*", "*://*.shopee.com.my/*", "*://*.shopee.co.th/*", "*://*.shopee.vn/*", "*://*.shopee.tw/*", "*://*.shopee.ph/*", "*://*.shopee.com.br/*", "*://*.shopee.com.mx/*", "*://*.shopee.com.co/*", "*://*.shopee.cl/*", "*://*.shopee.fr/*", "*://*.shopee.pl/*", "*://*.shopee.es/*", "*://*.shopee.in/*", "*://*.shopee.com.ar/*", "*://*.shopeekh.com/*", "*://*.shopee.com.mm/*", "*://*.shopee.com.la/*", "*://*.shopee.com/*", "*://*.shopee.cn/*", "*://*.shopee.kr/*", "*://*.tutid.co.id/*", "*://*.localhost/*", "*://0.0.0.0/*", "*://127.0.0.1/*" ],
+      "run_at": "document_start"
+   } ],
+   "content_security_policy": {
+      "extension_pages": "script-src 'self'; object-src 'self'"
+   },
+   "description": "Shopee FE Dev Tools 🚀",
+   "devtools_page": "devtools.html",
+   "externally_connectable": {
+      "matches": [ "*://*.shopee.sg/*", "*://*.shopee.co.id/*", "*://*.shopee.com.my/*", "*://*.shopee.co.th/*", "*://*.shopee.vn/*", "*://*.shopee.tw/*", "*://*.shopee.ph/*", "*://*.shopee.com.br/*", "*://*.shopee.com.mx/*", "*://*.shopee.com.co/*", "*://*.shopee.cl/*", "*://*.shopee.fr/*", "*://*.shopee.pl/*", "*://*.shopee.es/*", "*://*.shopee.in/*", "*://*.shopee.com.ar/*", "*://*.shopeemobile.com/*", "*://*.shopeekh.com/*", "*://*.shopee.com.mm/*", "*://*.shopee.com.la/*", "*://*.shopee.com/*", "*://*.shopee.cn/*", "*://*.shopee.kr/*", "*://*.tutid.co.id/*", "*://*.localhost/*", "*://0.0.0.0/*", "*://127.0.0.1/*", "*://*.shopee.io/*" ]
+   },
+   "host_permissions": [ "*://*.shopee.io/*", "*://*.shopee.sg/*", "*://*.shopee.co.id/*", "*://*.shopee.com.my/*", "*://*.shopee.co.th/*", "*://*.shopee.vn/*", "*://*.shopee.tw/*", "*://*.shopee.ph/*", "*://*.shopee.com.br/*", "*://*.shopee.com.mx/*", "*://*.shopee.com.co/*", "*://*.shopee.cl/*", "*://*.shopee.fr/*", "*://*.shopee.pl/*", "*://*.shopee.es/*", "*://*.shopee.in/*", "*://*.shopee.com.ar/*", "*://*.shopeekh.com/*", "*://*.shopee.com.mm/*", "*://*.shopee.com.la/*", "*://*.shopee.cn/*", "*://*.shopee.kr/*", "*://*.tutid.co.id/*", "*://*.shopee.com/*", "*://*.localhost/*", "*://0.0.0.0/*", "*://127.0.0.1/*", "*://*.shopeemobile.com/*" ],
+   "icons": {
+      "16": "decker_16.png",
+      "32": "decker_32.png",
+      "64": "decker_64.png"
+   },
+   "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEA0iwCqycg2UZVURChpEIGS4ksgUcAmt3Y1Y4deKbkn6eOdjJTjwnK9iFuIU2XhoqdxuVOj9j+uZxecmazbjaSYzOXsl9pxsFQzGsHnuIxTi0F1BVuc/RlQtSWUsrE8tR9KE+A5RTf7FWKrZv4ItcT+f4FpVzFo6WrzIY2Q+ZgZeAo776g2RX1TQ9+aWKNyQcwQ+IdJR25C/1rDduM1xcJC6fftCB7PTwdbuStYiiQ6XBSk9K+FgG6kj4XOtIOcp7P2C5tNNSQWuxQZ40AK0+qwqceOK8Y5D5EqC4nkzUcTvIPWZub9VM+JqGbd8+wqKNUlVdrw91VYeibVqkFhqm7DwIDAQAB",
+   "manifest_version": 3,
+   "name": "Shopee FE Dev Tools",
+   "permissions": [ "storage", "tabs", "activeTab", "scripting" ],
+   "update_url": "https://clients2.google.com/service/update2/crx",
+   "version": "2.12.2",
+   "web_accessible_resources": [ {
+      "matches": [ "*://*.shopee.io/*", "*://*.shopee.sg/*", "*://*.shopee.co.id/*", "*://*.shopee.com.my/*", "*://*.shopee.co.th/*", "*://*.shopee.vn/*", "*://*.shopee.tw/*", "*://*.shopee.ph/*", "*://*.shopee.com.br/*", "*://*.shopee.com.mx/*", "*://*.shopee.com.co/*", "*://*.shopee.cl/*", "*://*.shopee.fr/*", "*://*.shopee.pl/*", "*://*.shopee.es/*", "*://*.shopee.in/*", "*://*.shopee.com.ar/*", "*://*.shopeekh.com/*", "*://*.shopee.com.mm/*", "*://*.shopee.com.la/*", "*://*.shopee.com/*", "*://*.shopee.cn/*", "*://*.shopee.kr/*", "*://*.tutid.co.id/*", "*://*.localhost/*", "*://0.0.0.0/*", "*://127.0.0.1/*" ],
+      "resources": [ "decker_inject.js" ]
+   } ]
+}

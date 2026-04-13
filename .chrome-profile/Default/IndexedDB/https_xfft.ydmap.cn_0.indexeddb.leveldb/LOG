@@ -1,0 +1,14 @@
+2026/04/13-10:29:01.535 2841213 Reusing MANIFEST /Users/kecao/Desktop/work/Swift-Striker/.chrome-profile/Default/IndexedDB/https_xfft.ydmap.cn_0.indexeddb.leveldb/MANIFEST-000001
+2026/04/13-10:29:01.535 2841213 Recovering log #453
+2026/04/13-10:29:01.536 2841213 Reusing old log /Users/kecao/Desktop/work/Swift-Striker/.chrome-profile/Default/IndexedDB/https_xfft.ydmap.cn_0.indexeddb.leveldb/000453.log 
+2026/04/13-10:29:01.536 2841213 Delete type=2 #451
+2026/04/13-10:29:01.544 2841213 Level-0 table #458: started
+2026/04/13-10:29:01.545 2841213 Level-0 table #458: 1073 bytes OK
+2026/04/13-10:29:01.546 2841213 Delete type=0 #453
+2026/04/13-10:29:01.546 2841213 Manual compaction at level-0 from '\x00\x81\x00\x00\x00' @ 72057594037927935 : 1 .. '\x00\x82\x00\x00\x00' @ 0 : 0; will stop at '\x00\x81\x00\x00\xc8\x04\x00d\x00a\x00t\x00a' @ 8215 : 1
+2026/04/13-10:29:01.546 2841213 Compacting 1@0 + 1@1 files
+2026/04/13-10:29:01.547 2841213 Generated table #459@0: 5 keys, 264 bytes
+2026/04/13-10:29:01.547 2841213 Compacted 1@0 + 1@1 files => 264 bytes
+2026/04/13-10:29:01.547 2841213 compacted to: files[ 0 1 1 0 0 0 0 ]
+2026/04/13-10:29:01.548 2841213 Delete type=2 #458
+2026/04/13-10:29:01.548 2841213 Manual compaction at level-0 from '\x00\x81\x00\x00\xc8\x04\x00d\x00a\x00t\x00a' @ 8215 : 1 .. '\x00\x82\x00\x00\x00' @ 0 : 0; will stop at (end)

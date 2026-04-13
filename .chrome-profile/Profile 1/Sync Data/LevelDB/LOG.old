@@ -1,0 +1,17 @@
+2026/04/09-10:25:09.402 2841228 Creating DB /Users/kecao/Desktop/work/Swift-Striker/.chrome-profile/Profile 1/Sync Data/LevelDB since it was missing.
+2026/04/09-10:25:09.409 2841228 Reusing MANIFEST /Users/kecao/Desktop/work/Swift-Striker/.chrome-profile/Profile 1/Sync Data/LevelDB/MANIFEST-000001
+2026/04/09-10:31:00.896 2841213 Level-0 table #5: started
+2026/04/09-10:31:00.902 2841213 Level-0 table #5: 160398 bytes OK
+2026/04/09-10:31:00.905 2841213 Delete type=0 #3
+2026/04/09-12:04:25.137 2841215 Level-0 table #7: started
+2026/04/09-12:04:25.141 2841215 Level-0 table #7: 83568 bytes OK
+2026/04/09-12:04:25.143 2841215 Delete type=0 #4
+2026/04/09-17:05:19.327 2841213 Level-0 table #9: started
+2026/04/09-17:05:19.337 2841213 Level-0 table #9: 88614 bytes OK
+2026/04/09-17:05:19.342 2841213 Delete type=0 #6
+2026/04/09-18:30:14.568 2841213 Level-0 table #11: started
+2026/04/09-18:30:14.583 2841213 Level-0 table #11: 83880 bytes OK
+2026/04/09-18:30:14.588 2841213 Delete type=0 #8
+2026/04/09-19:55:48.296 2841215 Level-0 table #13: started
+2026/04/09-19:55:48.307 2841215 Level-0 table #13: 101525 bytes OK
+2026/04/09-19:55:48.312 2841215 Delete type=0 #10

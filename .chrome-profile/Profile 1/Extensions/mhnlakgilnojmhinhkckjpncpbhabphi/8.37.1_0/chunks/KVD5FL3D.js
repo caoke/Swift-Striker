@@ -1,0 +1,1 @@
+import{c as t}from"./JM7U7O7E.js";import{E as o}from"./66WCMSON.js";var c=r=>{let e=o(t);return r||(e==="auto"?window.matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light":e==="dark"?"dark":"light")};export{c as a};

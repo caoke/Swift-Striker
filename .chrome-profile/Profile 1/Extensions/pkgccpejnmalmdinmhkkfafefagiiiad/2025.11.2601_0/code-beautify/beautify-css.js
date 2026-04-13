@@ -1,0 +1,1 @@
+window.css_beautify=function(e,s,t){"use strict";var o=new Worker("./beautify-worker.js");o.onmessage=function(e){t&&t(e.data)},o.postMessage({source_text:(e||"").trim(),options:s})};

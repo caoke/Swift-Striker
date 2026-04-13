@@ -1,0 +1,5 @@
+2026/04/09-10:25:58.460 2841213 Creating DB /Users/kecao/Desktop/work/Swift-Striker/.chrome-profile/Profile 1/IndexedDB/https_seller.test.shopee.com.br_0.indexeddb.leveldb since it was missing.
+2026/04/09-10:25:58.468 2841213 Reusing MANIFEST /Users/kecao/Desktop/work/Swift-Striker/.chrome-profile/Profile 1/IndexedDB/https_seller.test.shopee.com.br_0.indexeddb.leveldb/MANIFEST-000001
+2026/04/09-10:37:10.013 2841227 Level-0 table #5: started
+2026/04/09-10:37:10.031 2841227 Level-0 table #5: 1295079 bytes OK
+2026/04/09-10:37:10.034 2841227 Delete type=0 #3

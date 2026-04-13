@@ -1,0 +1,1 @@
+window.addEventListener("DOMContentLoaded",function(){document.querySelectorAll(".example-button").forEach(function(e){e.addEventListener("click",function(e){e.preventDefault();var t=this.getAttribute("data-example");window.vueApp&&"function"==typeof window.vueApp.fillExample&&window.vueApp.fillExample(t)})})});
