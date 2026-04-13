@@ -1,1 +1,0 @@
-import{a as r}from"./2XAXL37X.js";import{c as t}from"./GAV6HCJA.js";var n=t(e=>{"use strict";"use client";Object.defineProperty(e,"__esModule",{value:!0});Object.defineProperty(e,"default",{enumerable:!0,get:function(){return u.createSvgIcon}});var u=r()});export{n as a};

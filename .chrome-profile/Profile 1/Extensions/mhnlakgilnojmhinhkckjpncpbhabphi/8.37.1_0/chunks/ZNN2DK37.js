@@ -1,1 +1,0 @@
-import{a as e}from"./KVD5FL3D.js";import{b as o}from"./UUMPP6XR.js";import{a as m}from"./4B6UFNBQ.js";import{f as d}from"./GAV6HCJA.js";var r=d(m());var h=t=>{let{shadowRootElement:i,children:n}=t,p=e();return r.default.createElement(o,{colorMode:p,popupContainer:i},n)},P=h;export{P as a};

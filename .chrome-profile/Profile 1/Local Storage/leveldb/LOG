@@ -1,9 +1,0 @@
-2026/04/13-09:50:44.497 2841289 Reusing MANIFEST /Users/kecao/Desktop/work/Swift-Striker/.chrome-profile/Profile 1/Local Storage/leveldb/MANIFEST-000001
-2026/04/13-09:50:44.498 2841289 Recovering log #77
-2026/04/13-09:50:44.499 2841289 Reusing old log /Users/kecao/Desktop/work/Swift-Striker/.chrome-profile/Profile 1/Local Storage/leveldb/000077.log 
-2026/04/13-10:00:46.338 284128c Level-0 table #82: started
-2026/04/13-10:00:46.343 284128c Level-0 table #82: 22101 bytes OK
-2026/04/13-10:00:46.348 284128c Delete type=0 #77
-2026/04/13-10:18:08.976 284128c Level-0 table #84: started
-2026/04/13-10:18:08.981 284128c Level-0 table #84: 21200 bytes OK
-2026/04/13-10:18:08.984 284128c Delete type=0 #81

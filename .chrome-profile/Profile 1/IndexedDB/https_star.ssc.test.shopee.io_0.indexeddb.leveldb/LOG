@@ -1,7 +1,0 @@
-2026/04/13-09:50:49.223 2841215 Reusing MANIFEST /Users/kecao/Desktop/work/Swift-Striker/.chrome-profile/Profile 1/IndexedDB/https_star.ssc.test.shopee.io_0.indexeddb.leveldb/MANIFEST-000001
-2026/04/13-09:50:49.224 2841215 Recovering log #3
-2026/04/13-09:50:49.225 2841215 Reusing old log /Users/kecao/Desktop/work/Swift-Striker/.chrome-profile/Profile 1/IndexedDB/https_star.ssc.test.shopee.io_0.indexeddb.leveldb/000003.log 
-2026/04/13-09:50:51.256 2841228 Level-0 table #5: started
-2026/04/13-09:50:51.258 2841228 Level-0 table #5: 2593 bytes OK
-2026/04/13-09:50:51.260 2841228 Delete type=0 #3
-2026/04/13-09:50:51.260 2841228 Manual compaction at level-0 from (begin) .. (end); will stop at (end)

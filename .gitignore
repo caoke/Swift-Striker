@@ -1,1 +1,5 @@
 node_modules
+.venv
+.chrome-profile
+debug-*.png
+*.log
